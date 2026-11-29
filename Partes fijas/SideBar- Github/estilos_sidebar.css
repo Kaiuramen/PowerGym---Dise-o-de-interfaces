@@ -1,0 +1,99 @@
+html{
+    font-size: 62.5%; /* --- Transforma el font-size predeterminado de 16px a 10px --- */
+}
+
+*{
+    margin:0; /* --- Elimina el margen a todos los elementos --- */
+    padding:0; /* --- Elimina el padding a todos los elementos --- */
+}
+
+/* 
+=============================
+== Propiedades del sidebar ==
+=============================
+*/
+
+#menu_lateral{
+    background-color: #012C55;
+    width: 300px;
+
+    
+    #titulo_sidebar{
+        font-size: 3rem;
+    }
+
+    /* --- Encabezado del sidebar --- */
+    .offcanvas-header{
+        font-family: "Bakbak One", sans-serif;
+        justify-content: space-around;
+        color: white;
+
+        /* --- Diseño botón sidebar --- */
+        .btn-close{
+            font-size: 15px;
+            margin: 0px;
+        }
+    }
+    
+    /* --- Cuerpo del sidebar --- */
+    .offcanvas-body{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        font-family: "Inter", sans-serif;
+        font-weight: 800;
+    }
+}
+
+/*
+========================================
+== Propiedades del cuerpo del sidebar ==
+========================================
+*/
+
+.caja_links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    gap: 30px;
+
+    /* --- Caja del vínculo --- */
+    .casilla_link{
+        display: flex;
+        width: 95%;
+        height: 60px;
+        padding: 0px 20px;
+    }
+
+    /* --- Vínculo cuando pasas el cursor --- */
+    .casilla_link:hover{
+    background-color: red;
+    border-radius: 10px;
+    }
+}
+
+/* --- Diseño del vínculo --- */
+.link{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    text-decoration: none;
+    font-size: 3rem; /* --- Tamaño de los íconos --- */
+    color:white;
+
+    /* --- Texto de los vínculos --- */
+    .texto_link{
+        font-size: 2.2rem;
+        margin: 0px;
+    }
+}
+
+/* --- Tamaño del logotipo --- */
+.logo_sidebar{
+    color: white;
+    font-weight: 600;
+    width: 60%;
+}

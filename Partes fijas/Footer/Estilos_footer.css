@@ -1,0 +1,200 @@
+
+/* Distribución de general de la página */
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    margin: 0px;
+    min-height: 100vh;
+    display: grid;
+    grid-template:  "Header" 15vh
+                    "Main"  80vh
+                    "Footer" 
+                    ;
+    gap: 20px;
+    header{
+        grid-area: Header;
+        background-color: blueviolet;
+    }
+    main{
+        grid-area: Main;
+        background-color: rgb(232, 188, 57);
+    }
+
+    .seccion_inferior{
+        grid-area: Footer;
+        background-color: #001D3D;
+    }
+}
+
+
+.copyright{
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    padding:10px;
+}
+
+/* --- Estilos para pantallas menores a 768px --- */
+
+/* --- Propiedades para manejar los elementos del footer --- */
+.seccion_inferior{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+/* --- Distribución de elementos caja superior --- */
+.caja_superior{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0px;
+    width: 100%;
+    height: 60%;
+    .texto_redes{
+        font-family: "Bakbak One", sans-serif;
+        font-size: 1.8rem;
+        color:white;
+    }
+    .logo_inferior{
+        width: 200px;
+    }
+}
+
+/* --- Íconos redes sociales --- */
+.redes_sociales{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    .link_redes{
+        color:white;
+        font-size: 2.5rem;
+    }
+}
+
+/* --- Distribución elementos caja inferior --- */
+.caja_inferior1{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+
+    hr{
+        width: 100%;
+    }
+
+    .titulo_seccion{
+        font-family: "Bakbak One", sans-serif;
+        color: white;
+        font-size: 1.5rem;
+    }
+    .texto_lista{
+        font-family: "Inter", sans-serif;
+        font-size: 1.35rem;
+        color:white;
+        
+        a{
+            color:white;
+            text-decoration: none;
+        }
+    }
+}
+
+.caja_inferior2{
+    display: none;
+}
+/* --- Diseño para la flecha del acordeón (details) --- */
+
+.titulo_seccion{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    cursor:pointer;
+}
+
+.titulo_seccion::after{
+    font-size: 2rem;
+    font-weight: 900;
+    content: "^";
+    color: white;
+    transition: transform 0.2s ease;
+}
+
+.seccion[open] .titulo_seccion::after{
+    transform: rotate(180deg);
+}
+
+/* --- Copyright --- */
+
+.copyright{
+    font-size: 1.5rem;
+    color:white;
+}
+
+/*
+
+=============================
+= Pantallas mayores a 768px =
+=============================
+
+*/
+
+@media (min-width: 768px){
+    .seccion_inferior{
+        padding:0;
+    }
+
+    .caja_superior{
+        flex-direction: row;
+        padding: 20px 0px; 
+        gap: 30px;
+    }
+
+    .caja_inferior1{
+        display: none;
+    }
+
+    .caja_inferior2{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding: 20px 0px;
+        width: 80%;
+
+        .lista_titulo{
+            font-family: "Bakbak One", sans-serif;
+            color:white;
+            font-size: 2rem;
+        }
+        
+        .texto_lista a{
+            font-family: "Inter", sans-serif;
+            text-decoration: none;
+            color:rgba(231, 230, 230, 0.792);
+        }
+
+        .texto_lista{
+            font-family: "Inter", sans-serif;
+            margin: 10px 0px;
+            font-size: 1.5rem;
+            list-style-type: none;
+            color:rgba(231, 230, 230, 0.792);
+        }
+    }
+
+    .caja_seccion{
+        width: 37%;
+    }
+}
+
+
+
+@media (min-width: 1020px){
+    .caja_seccion{
+        width: 27%;
+    }
+}

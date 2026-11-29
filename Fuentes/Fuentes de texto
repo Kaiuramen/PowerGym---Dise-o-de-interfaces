@@ -1,0 +1,13 @@
+Link de las fuentes para HTML
+
+<!---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@200;300;400;500;600;700&family=Bakbak+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+--->
+
+Forma de usar font-family:
+
+font-family: "Bakbak One", sans-serif;
+font-family: "Bai Jamjuree", sans-serif;
+font-family: "Inter", sans-serif;
